@@ -1,0 +1,40 @@
+# Build outputs
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# Debug symbols and logs
+*.pdb
+*.ilk
+*.log
+
+# CMake and build directories
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+build/
+out/
+
+# Visual Studio artifacts
+.vs/
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# VS Code workspace settings (optional)
+.vscode/
+
+# Runtime files
+input.txt
+output.txt
